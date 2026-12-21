@@ -1,71 +1,62 @@
-# Getting Started with Create React App
+<p align="center">
+  <img src="public/TaskFlow.png" alt="Logo TaskFlow" width="220">
+</p>
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).\
-This is the Link for the Back-end of this Application (https://github.com/FocusFine89/taskflow-back-end).
+# TaskFlow – Front-end
 
-## Available Scripts
+**TaskFlow** è un'applicazione web per organizzare **attività, progetti e abitudini** in un unico posto, con una dashboard che mostra i progressi con dei grafici.
 
-In the project directory, you can run:
+Questo repository contiene il **front-end** in React.
+Il back-end (Java Spring Boot + PostgreSQL) è qui: 👉 [taskflow-back-end](https://github.com/Nikita-952/taskflow-back-end)
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Funzionalità
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+- **Registrazione e login** con autenticazione tramite token JWT
+- **Dashboard** riassuntiva con grafici (a barre e a ciambella) sull'andamento di attività e abitudini
+- **Tasks**: creazione, modifica, completamento ed eliminazione delle attività
+- **Progetti**: gestione dei progetti con le relative attività
+- **Habits**: habit tracker per segnare le abitudini giorno per giorno
+- Gestione centralizzata dello stato e dei messaggi di errore
 
-### `npm test`
+## Tecnologie
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+| Ambito | Strumenti |
+|---|---|
+| Libreria UI | React 18 |
+| Stato globale | Redux Toolkit, React Redux |
+| Navigazione | React Router |
+| Stile | React Bootstrap, Bootstrap 5, CSS |
+| Grafici | Chart.js, react-chartjs-2 |
+| Comunicazione con il back-end | API REST (fetch) con token JWT |
 
-### `npm run build`
+## Struttura del progetto
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```
+src/
+├── Components/      # Pagine e componenti (HomePage, Tasks, Projects, Habits, Login, Register, SideBar)
+├── redux/
+│   ├── actions/     # Chiamate alle API REST del back-end
+│   ├── reducers/    # Gestione dello stato (login, tasks, progetti, abitudini, errori)
+│   └── store/       # Configurazione dello store Redux
+└── css/             # Stili delle singole pagine
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Avvio in locale
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Requisiti: **Node.js** e il [back-end](https://github.com/Nikita-952/taskflow-back-end) avviato.
 
-### `npm run eject`
+```bash
+git clone https://github.com/Nikita-952/taskflow-frontend.git
+cd taskflow-frontend
+npm install
+npm start
+```
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+L'app si apre su [http://localhost:3000](http://localhost:3000).
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## Autore
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+**Nikita Ivanov** – Full Stack Web Developer
+Progetto personale realizzato al termine del corso Full Stack Web Development di **Epicode** (2024).
